@@ -1,0 +1,49 @@
+{
+  "status": "PASS-normal-R3-verified-release-artifacts",
+  "edition": "normal",
+  "infinite_energy": false,
+  "guest_bytes": 81920,
+  "D64_sha256": "7f5f2c78f0a1d041e1fe8fc0d376835a9e8bdef5e94a6e607c0abcf5c1e4ab6a",
+  "MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+  "documentation_files_byte_exact_to_full_package": 258,
+  "assets": [
+    {
+      "name": "plus64-usagi-completo-r3-2026-12-06.zip",
+      "bytes": 53425715,
+      "sha256": "72fcdd34d2669c62d25ec4085ef211ed38085f687a165d421c8274c459b64170",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-completo-r3-2026-12-06.zip"
+    },
+    {
+      "name": "plus64-usagi-sorgenti-r3-2026-12-06.zip",
+      "bytes": 28275817,
+      "sha256": "66d89e74915a7d1c425aeb3066558456e0db7e57d240731f68e90bf91fffe54e",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-sorgenti-r3-2026-12-06.zip"
+    },
+    {
+      "name": "plus64-manuale-sviluppatore-it-en-2026-12-06.zip",
+      "bytes": 2134648,
+      "sha256": "c551e20774fe8fa753b0d2346c94c2a22abd89963fb8076dbedf033e97b7f90e",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-manuale-sviluppatore-it-en-2026-12-06.zip"
+    },
+    {
+      "name": "Manuale_Sviluppatore_PLUS64_RAM80_IT.pdf",
+      "bytes": 474722,
+      "sha256": "27d133843bfbcb9bc240b89902a6ba77612d129e0e09371c49d21bd6b334e86f",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/Manuale_Sviluppatore_PLUS64_RAM80_IT.pdf"
+    },
+    {
+      "name": "PLUS64_RAM80_Developer_Manual_EN.pdf",
+      "bytes": 463436,
+      "sha256": "824be71b3fee1d16547f846e91afdf0a401ad179a59f3ee356d9ccc27e2eb098",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/PLUS64_RAM80_Developer_Manual_EN.pdf"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 537,
+      "sha256": "b51267dc0f86b45b7bc5d2d5bd253abe97187a96a18374f3e210b9c15700c175",
+      "url": "https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/SHA256SUMS.txt"
+    }
+  ],
+  "release_url": "https://github.com/abattiloro78-codex/plus64-downloads/releases/tag/usagi-2026-12-06-r3",
+  "download_delivery": "repository-files-linked-from-release"
+}

@@ -1,0 +1,5 @@
+72fcdd34d2669c62d25ec4085ef211ed38085f687a165d421c8274c459b64170  plus64-usagi-completo-r3-2026-12-06.zip
+66d89e74915a7d1c425aeb3066558456e0db7e57d240731f68e90bf91fffe54e  plus64-usagi-sorgenti-r3-2026-12-06.zip
+c551e20774fe8fa753b0d2346c94c2a22abd89963fb8076dbedf033e97b7f90e  plus64-manuale-sviluppatore-it-en-2026-12-06.zip
+27d133843bfbcb9bc240b89902a6ba77612d129e0e09371c49d21bd6b334e86f  Manuale_Sviluppatore_PLUS64_RAM80_IT.pdf
+824be71b3fee1d16547f846e91afdf0a401ad179a59f3ee356d9ccc27e2eb098  PLUS64_RAM80_Developer_Manual_EN.pdf

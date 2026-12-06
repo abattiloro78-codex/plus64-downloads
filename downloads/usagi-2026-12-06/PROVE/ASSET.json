@@ -1,0 +1,10 @@
+{
+  "status": "PASS-independent-normal-release-convenience-assets-byte-exact",
+  "edition": "normal",
+  "infinite_energy": false,
+  "assets_hashed": 6,
+  "checksum_entries": 5,
+  "manual_ZIP_entries_byte_exact_to_full_package": 258,
+  "PDFs_byte_exact_to_full_package": 2,
+  "guest_bytes": 81920
+}

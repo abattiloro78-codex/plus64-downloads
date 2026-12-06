@@ -1,0 +1,138 @@
+{
+  "status": "PASS-four-brown-peasant-disguise-poses-C-oracle-and-R2-regressions",
+  "scope": "Actual C SVM interpreter and original6502script audit. Not a whole-game Windows/hardware performance qualification.",
+  "baseline_D64_sha256": "136b1db5254f26e14bad52c79c396bdbf5f40cc7a0a9d5aa23b2d7fd3aed7f2c",
+  "MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+  "root_cause": "Four disguised-only programs copied base81blue instead of original brown53 during source lookup7040 poses111..114; original opcode77 changes to81 only before poses116/115.",
+  "changed_programs": [
+    52,
+    53,
+    54,
+    55
+  ],
+  "semantic_code_edits": "Only copy_base81 to53 in the four programs; constant-ID permutation is binary64/expression-semantics exact.",
+  "masks_program_IDs_routes_and_legacy_exact_except_four_copy_base_operands": true,
+  "constants_and_all_expressions_semantically_exact": true,
+  "implicit_program0_preserved_empty": true,
+  "approved_context_count": 804,
+  "approved_contexts_unchanged": 796,
+  "intentional_previously_blue_contexts_corrected": [
+    {
+      "id": 557,
+      "context": "extended14-f0-6f",
+      "actor": 14,
+      "family": 0,
+      "pose": 111,
+      "local": 53,
+      "garment_pixels": 334,
+      "reference_image_sha256": "e57b69a6893f82e2eaf5281cc73d5b40e4d3de8840c2b19ba7b9547003500930"
+    },
+    {
+      "id": 558,
+      "context": "extended14-f0-70",
+      "actor": 14,
+      "family": 0,
+      "pose": 112,
+      "local": 53,
+      "garment_pixels": 330,
+      "reference_image_sha256": "ff1cda028b123a513bba2fbfaee398b110cb4d17ce54f00a89f4c8f008cd2f9d"
+    },
+    {
+      "id": 559,
+      "context": "extended14-f0-71",
+      "actor": 14,
+      "family": 0,
+      "pose": 113,
+      "local": 53,
+      "garment_pixels": 302,
+      "reference_image_sha256": "f2270c19524d64ee3cbf24dbac2773f7a2c027c78b03c21c0be77ff55aed2071"
+    },
+    {
+      "id": 560,
+      "context": "extended14-f0-72",
+      "actor": 14,
+      "family": 0,
+      "pose": 114,
+      "local": 53,
+      "garment_pixels": 158,
+      "reference_image_sha256": "fc7733d58cf192b0265a9a7563b0e741898aac2ca020581f31a36c6473a7f881"
+    },
+    {
+      "id": 582,
+      "context": "extended16-f0-6f",
+      "actor": 16,
+      "family": 0,
+      "pose": 111,
+      "local": 53,
+      "garment_pixels": 334,
+      "reference_image_sha256": "e57b69a6893f82e2eaf5281cc73d5b40e4d3de8840c2b19ba7b9547003500930"
+    },
+    {
+      "id": 583,
+      "context": "extended16-f0-70",
+      "actor": 16,
+      "family": 0,
+      "pose": 112,
+      "local": 53,
+      "garment_pixels": 330,
+      "reference_image_sha256": "ff1cda028b123a513bba2fbfaee398b110cb4d17ce54f00a89f4c8f008cd2f9d"
+    },
+    {
+      "id": 584,
+      "context": "extended16-f0-71",
+      "actor": 16,
+      "family": 0,
+      "pose": 113,
+      "local": 53,
+      "garment_pixels": 302,
+      "reference_image_sha256": "f2270c19524d64ee3cbf24dbac2773f7a2c027c78b03c21c0be77ff55aed2071"
+    },
+    {
+      "id": 585,
+      "context": "extended16-f0-72",
+      "actor": 16,
+      "family": 0,
+      "pose": 114,
+      "local": 53,
+      "garment_pixels": 158,
+      "reference_image_sha256": "fc7733d58cf192b0265a9a7563b0e741898aac2ca020581f31a36c6473a7f881"
+    }
+  ],
+  "approved_C_checks": 1608,
+  "actual_sequence_and_interrupted_colour_checks": 40,
+  "R2_samurai_regression_checks": 2604,
+  "C_pixel_errors": 0,
+  "geometry_and_transparency_exact": true,
+  "MAIN_or_runtime_or_sourcebank_modified": false,
+  "new_persistent_guest_bytes": 0,
+  "guest_bytes": 81920,
+  "raw_bytes": 15205,
+  "method2_bytes": 6294,
+  "existing_VM_encoder_unchanged": true,
+  "vm_packet_encoder": {
+    "mf": "BT2",
+    "nice_len": 266,
+    "depth": 0,
+    "lc": 0,
+    "lp": 1,
+    "pb": 0,
+    "dict_size": 65536
+  },
+  "method2_roundtrip_and_CRC_exact": true,
+  "artifacts": {
+    "sprite_vm.bin": {
+      "bytes": 15205,
+      "sha256": "6077dc55e3c46d2a63ea046ad70384b685a1504f602b778201f032797d2befe8"
+    },
+    "sprite_vm.method2.p64z": {
+      "bytes": 6294,
+      "sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f"
+    },
+    "sprite_vm.p64z": {
+      "bytes": 7377,
+      "sha256": "541b849142d4051ff5f923f81a3f03ccc64d6b509b115432516ada24ca6b1a84"
+    }
+  },
+  "original_script_audit": "../original-audit/PROOF.json",
+  "original_script_audit_sha256": "b15911fb3544a9a9fbc76832b50d042e9df01b755a5bc648ffd07a4ae5525c61"
+}

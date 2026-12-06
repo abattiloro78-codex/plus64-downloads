@@ -1,0 +1,23 @@
+{
+  "status": "PASS-normal-R3-disguise-colour-and-original-energy-source-rebuild",
+  "D64_sha256": "7f5f2c78f0a1d041e1fe8fc0d376835a9e8bdef5e94a6e607c0abcf5c1e4ab6a",
+  "MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+  "VM_method2_sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f",
+  "guest_main_bytes": 65536,
+  "guest_AUX_bytes": 16384,
+  "guest_bytes": 81920,
+  "VM_method2_bytes": 6294,
+  "infinite_energy": false,
+  "trainer_removed": true,
+  "normal_energy_MAIN_exact_R2": true,
+  "all17_backgrounds_exact_to_R2": true,
+  "source_bank_exact_to_R2": true,
+  "runtime_unchanged": true,
+  "runtime_exe_sha256": "06fac9bd3767a469c3740a1031fddfa184c9ee3192d9b9187483ef876407823f",
+  "disguise_contexts_corrected": 8,
+  "old_disguise_unrelated_contexts_exact": 796,
+  "all804_silhouettes_exact": true,
+  "samurai_R2_C_checks": 2604,
+  "source_forward_rebuild_from_extracted_ZIP": true,
+  "scope": "Normal game with unchanged energy rules, current brown disguise and all preceding graphics/load fixes. Current checks bind the exact R3 source/disk and colour oracles. R2 tavern/live gameplay reports are historical; no new native Windows, physical hardware, full campaign or performance improvement is claimed."
+}
