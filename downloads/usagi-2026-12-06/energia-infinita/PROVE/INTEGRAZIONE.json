@@ -1,0 +1,54 @@
+{
+  "status": "PASS-user-requested-infinite-energy-R3-colour-correction-and-source-rebuild",
+  "D64_sha256": "9d1a9e9c569a3bbeae902dcf65473088eff3ec9c1a41ec976dcdd6ca244fb2f2",
+  "MAIN_sha256": "532ff89c4c27466935546b65e6a1dbee7c203e7a611a3fad24f8bbb34e6753da",
+  "VM_method2_sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f",
+  "source_manifest_sha256": "ecce7d2c291330a68c27348a031badb087f5c49980afc928d008d636014b6e73",
+  "source_files": 118,
+  "infinite_energy": true,
+  "energy_value": 9,
+  "user_requested_variant": true,
+  "guest_main_bytes": 65536,
+  "guest_AUX_bytes": 16384,
+  "guest_bytes": 81920,
+  "VM_method2_bytes": 6294,
+  "all17_backgrounds_exact_to_R2": true,
+  "source_bank_exact_to_R2": true,
+  "runtime_unchanged": true,
+  "runtime_exe_sha256": "06fac9bd3767a469c3740a1031fddfa184c9ee3192d9b9187483ef876407823f",
+  "disguise_contexts_corrected": 8,
+  "old_disguise_unrelated_contexts_exact": 796,
+  "samurai_R2_C_checks": 2604,
+  "hero_energy_only": true,
+  "NPC_damage_CPU_contracts": 12288,
+  "original_karma_and_non_energy_terrain_deaths_retained": true,
+  "source_forward_rebuild_from_extracted_ZIP_stdlib_only": true,
+  "proofs": {
+    "energy": {
+      "path": "/workspace/work/usagi-bugs-013/energy/FINAL.json",
+      "sha256": "0f9c9db7c93af5e15e6476010a1493246d5ad65076075a838651e65b2bf3bd4f",
+      "status": "PASS-separate-infinite-energy-full-CPU-contracts-and-cold-C16-Plus4-combat-observations"
+    },
+    "energy_CPU": {
+      "path": "/workspace/work/usagi-bugs-013/energy/CPU_PROOF.json",
+      "sha256": "8b72f6edecd6fce5213666d987a6edc3ccff1133636bfe3a1be191149533af4e",
+      "status": "PASS-infinite-energy-original-opcode69-hero-and-NPC-CPU-contracts"
+    },
+    "disguise": {
+      "path": "/workspace/work/usagi-bugs-013/disguise/final-002/PROOF.json",
+      "sha256": "39987d382baa0172a7c7173994d4816700be05bb584a128d986c89de2d655817",
+      "status": "PASS-four-brown-peasant-disguise-poses-C-oracle-and-R2-regressions"
+    },
+    "source": {
+      "path": "/workspace/work/usagi-bugs-013/energy-integration/SOURCE_QA.json",
+      "sha256": "1c570e7cc5a29e7664a13ed552d297e5a4afca543ed4bf0a7b44f22f4aeb39b4",
+      "status": "PASS-energy-extracted-source-ZIP-python3-S-rebuild-byte-exact"
+    },
+    "energy_patch": {
+      "path": "/workspace/work/usagi-bugs-013/energy/PATCH_BUILD.json",
+      "sha256": "b3267c253382179b6436db1cc0206c9b6561b0a28bbb7df71eae4732a62ee9e9",
+      "status": "BUILT-explicit-separate-infinite-energy-edition"
+    }
+  },
+  "scope": "Explicit user-requested separate infinite-energy edition, current brown disguise and all prior graphics/load fixes. Native C16/Plus4 cold-combat observations plus full original-opcode CPU cases and source rebuild. Raw collectors preserve a stopped run and unmet optional natural-NPC coverage; no full campaign, hardware, native-Windows or performance-improvement claim."
+}

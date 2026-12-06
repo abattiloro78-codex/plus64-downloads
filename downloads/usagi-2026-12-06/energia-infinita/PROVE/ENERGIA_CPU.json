@@ -1,0 +1,23 @@
+{
+  "status": "PASS-infinite-energy-original-opcode69-hero-and-NPC-CPU-contracts",
+  "input_MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+  "MAIN_sha256": "532ff89c4c27466935546b65e6a1dbee7c203e7a611a3fad24f8bbb34e6753da",
+  "full_original_handler_entry": 20364,
+  "normal_continuation": 20737,
+  "energy_death_continuation": 19644,
+  "hero_cases": 4096,
+  "NPC_original_semantics_cases": 12288,
+  "pending_damage_7F_cases": 1024,
+  "isolated_helper_flag_cases": 8192,
+  "healing_max9_cases": 20,
+  "hero_never_takes_energy_death_branch": true,
+  "NPC_full_handler_registers_hardware_flags_live_stack_and_memory_exact": true,
+  "normal_max_energy": 9,
+  "no_HP255_or_periodic_refill": true,
+  "no_changes_to_AI_collision_damage_selection_knockback_karma_score": true,
+  "terrain_and_karma_deaths_are_not_energy_loss_and_remain_original": true,
+  "guest_bytes": 81920,
+  "additional_reserved_RAM": 0,
+  "physical_or_Windows_native_test": false,
+  "elapsed_seconds": 48.820019119000335
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS-complete-infinite-energy-package-assembly-CRC",
+  "ZIP": "/workspace/work/usagi-bugs-013/delivery-energy/plus64-usagi-energia-infinita-2026-12-06.zip",
+  "ZIP_bytes": 53451328,
+  "ZIP_sha256": "218e9c84312ec5391e3370206c9d2be19b023fd4851ce362fba1d6fbe57704cc",
+  "source_ZIP": "/workspace/work/usagi-bugs-013/delivery-energy/plus64-usagi-energia-infinita-sorgenti-2026-12-06.zip",
+  "source_ZIP_bytes": 28285720,
+  "source_ZIP_sha256": "4b87d915f40e76ba28031c35692d421f877f55772ddad74b6f343654c0ca189b",
+  "members": 367,
+  "source_members": 4555,
+  "version": {
+    "status": "ASSEMBLED-complete-user-requested-infinite-energy-variant",
+    "date": "2026-12-06",
+    "guest_bytes": 81920,
+    "D64_sha256": "9d1a9e9c569a3bbeae902dcf65473088eff3ec9c1a41ec976dcdd6ca244fb2f2",
+    "MAIN_sha256": "532ff89c4c27466935546b65e6a1dbee7c203e7a611a3fad24f8bbb34e6753da",
+    "windows_exe_sha256": "06fac9bd3767a469c3740a1031fddfa184c9ee3192d9b9187483ef876407823f",
+    "source_archive": "plus64-usagi-energia-infinita-sorgenti-2026-12-06.zip",
+    "source_archive_sha256": "4b87d915f40e76ba28031c35692d421f877f55772ddad74b6f343654c0ca189b",
+    "runtime_code_modified": false,
+    "game_code_modified": true,
+    "previous_updates_required": false,
+    "infinite_energy": true,
+    "trainer_removed": false,
+    "variant_requested_by_user": true,
+    "fixed_hero_energy_value": 9,
+    "energy_value_is_starting_value": true,
+    "separate_from_normal_release": true,
+    "fixed": [
+      "disguised-ninja-brown-garment-during-undressing"
+    ],
+    "prior_tavern_samurai_peach_scenery_fixes_preserved": true,
+    "focused_gameplay_checks": true,
+    "focused_gameplay_hosts": [
+      "c16",
+      "plus4"
+    ],
+    "focused_gameplay_environment": "Linux",
+    "full_campaign_claimed": false,
+    "native_Windows_playtest": false,
+    "physical_hardware_playtest": false
+  },
+  "energy_proof": "/workspace/work/usagi-bugs-013/energy/FINAL.json",
+  "builder_sha256": "51f051420bc7d2ca19e0a625f78e4c2e92063e52057f14d5b79f860f3d53ae05"
+}

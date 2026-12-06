@@ -1,0 +1,93 @@
+{
+  "status": "PASS-separate-infinite-energy-full-CPU-contracts-and-cold-C16-Plus4-combat-observations",
+  "D64": "/workspace/work/usagi-bugs-013/energy-integration/build-candidate-001/boot/USAGI.D64",
+  "D64_sha256": "9d1a9e9c569a3bbeae902dcf65473088eff3ec9c1a41ec976dcdd6ca244fb2f2",
+  "MAIN_sha256": "532ff89c4c27466935546b65e6a1dbee7c203e7a611a3fad24f8bbb34e6753da",
+  "VM_method2_sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f",
+  "guest_bytes": 81920,
+  "additional_reserved_RAM": 0,
+  "changed_MAIN_bytes": 18,
+  "hero_normal_max_energy": 9,
+  "HP255_used": false,
+  "periodic_refill_used": false,
+  "always_enabled_in_this_separate_edition": true,
+  "normal_R3_modified": false,
+  "runtime_or_platform_modified": false,
+  "CPU_proof": {
+    "path": "/workspace/work/usagi-bugs-013/energy/CPU_PROOF.json",
+    "sha256": "8b72f6edecd6fce5213666d987a6edc3ccff1133636bfe3a1be191149533af4e",
+    "status": "PASS-infinite-energy-original-opcode69-hero-and-NPC-CPU-contracts",
+    "hero_full_handler_cases": 4096,
+    "NPC_exact_original_full_handler_cases": 12288,
+    "pending_damage_cases": 1024,
+    "flag_cases": 8192,
+    "healing_cases": 20
+  },
+  "independent_original_HP_writers_audit": {
+    "path": "/workspace/work/usagi-bugs-013/energy/independent/HP_WRITERS_AUDIT.json",
+    "sha256": "b54938d7b5bb83ff2aabcfebe3943fc0adacb48fdcdf448f266bdf1bc88219f8"
+  },
+  "patch_build": {
+    "path": "/workspace/work/usagi-bugs-013/energy/PATCH_BUILD.json",
+    "sha256": "b3267c253382179b6436db1cc0206c9b6561b0a28bbb7df71eae4732a62ee9e9"
+  },
+  "native": [
+    {
+      "model": "c16",
+      "status": "PASS-observed-bounded-real-combat-hero-energy-contract",
+      "raw_collector_proof": "/workspace/work/usagi-bugs-013/energy/native-c16-002/PROOF.json",
+      "raw_collector_sha256": "3f1e7895d49f2abd3898fef84284f11270ade06f58d2c69cff2b8b73a8c5cdd8",
+      "raw_collector_status": "FAIL-native-energy-combat-or-harness",
+      "raw_collector_end_reason": "KeyboardInterrupt()",
+      "raw_collector_normally_completed": false,
+      "hero_real_energy_losses_prevented": 83,
+      "hero_energy_after_every_observed_store": 9,
+      "recorded_state_samples": 58,
+      "all_recorded_state_samples_energy9_GAME_active_loader_ok": true,
+      "emulated_clock_delta": 401948654,
+      "actual_native_NPC_loss_events": 0,
+      "native_NPC_damage_claimed": false,
+      "NPC_correctness_basis": "12288 exhaustive original full-handler CPU comparisons in CPU_PROOF.json",
+      "scene": 1,
+      "original_unmodified_GAME_start": true,
+      "monitor_guest_assignments": [],
+      "no_HP_AI_collision_code_or_CPU_register_assignments": true,
+      "cold_start_same_attachment_no_undump_or_reattach": true,
+      "capture_at_collection_end": "/workspace/work/usagi-bugs-013/energy/native-c16-002/failure.bmp",
+      "capture_name_note": "The raw harness names its terminal capture failure; this capture records energy9 at collection end, not a game energy failure.",
+      "raw_scope_note": "The raw collector docstring describes the optional AC6 fixture. For these scene1 runs it is stale; actual monitor_guest_assignments is empty and initial/final scene equals1."
+    },
+    {
+      "model": "plus4",
+      "status": "PASS-observed-bounded-real-combat-hero-energy-contract",
+      "raw_collector_proof": "/workspace/work/usagi-bugs-013/energy/native-plus4-002/PROOF.json",
+      "raw_collector_sha256": "0d4e40891e5a297b8aedef052b8d8a0053900ecddd9a6c3c4312c358d84a5fe8",
+      "raw_collector_status": "FAIL-native-energy-combat-or-harness",
+      "raw_collector_end_reason": "AssertionError('Bounded combat did not produce enough real hero/NPC energy events')",
+      "raw_collector_normally_completed": false,
+      "hero_real_energy_losses_prevented": 65,
+      "hero_energy_after_every_observed_store": 9,
+      "recorded_state_samples": 61,
+      "all_recorded_state_samples_energy9_GAME_active_loader_ok": true,
+      "emulated_clock_delta": 422186846,
+      "actual_native_NPC_loss_events": 0,
+      "native_NPC_damage_claimed": false,
+      "NPC_correctness_basis": "12288 exhaustive original full-handler CPU comparisons in CPU_PROOF.json",
+      "scene": 1,
+      "original_unmodified_GAME_start": true,
+      "monitor_guest_assignments": [],
+      "no_HP_AI_collision_code_or_CPU_register_assignments": true,
+      "cold_start_same_attachment_no_undump_or_reattach": true,
+      "capture_at_collection_end": "/workspace/work/usagi-bugs-013/energy/native-plus4-002/failure.bmp",
+      "capture_name_note": "The raw harness names its terminal capture failure; this capture records energy9 at collection end, not a game energy failure.",
+      "raw_scope_note": "The raw collector docstring describes the optional AC6 fixture. For these scene1 runs it is stale; actual monitor_guest_assignments is empty and initial/final scene equals1."
+    }
+  ],
+  "collector_resolution": "C16 collection intentionally interrupted after sufficient positive evidence; Plus4 reached the bounded collector quota because optional real NPC loss was not observed. All observed hero-energy assertions passed. Raw outcomes are preserved unchanged and are not represented as full normal harness completion. Native NPC damage is not claimed.",
+  "original_scene6_fixture_not_selected": "Earlier AC6 combat fixture ended in original non-energy death with HP9 and no real HP-store combat events; not used as positive energy-combat proof.",
+  "scope": "Energy only. NPC damage, AI, collisions, knockback, karma, score and original terrain/story death events remain original. Tests use Linux native observer; no physical hardware or Windows performance claim; no full campaign claim.",
+  "cleanup": {
+    "native_collectors_and_observer_processes_remaining": []
+  },
+  "timestamp_UTC": "2026-12-06T16:27:16.224661+00:00"
+}
