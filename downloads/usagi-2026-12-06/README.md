@@ -15,7 +15,7 @@
 
 Estrai tutto in una nuova cartella e avvia **AVVIA_USAGI.cmd**, oppure **AVVIA_USAGI_PLUS4.cmd** per l'ospite Plus/4. Nessun aggiornamento precedente necessario. / Extract into a fresh folder and run the matching launcher; no previous update is needed.
 
-La veste dei ninja travestiti conserva il marrone durante la svestizione. Sono incluse tutte le precedenti correzioni di taverna, samurai, peschi e scenari. / Disguised ninja garments retain brown during undressing; previous tavern, samurai, peach-tree and scenery fixes are included.
+Sono incluse tutte le precedenti correzioni di taverna, samurai, peschi e scenari. / Previous tavern, samurai, peach-tree and scenery fixes are included.
 
 **64 KiB + 16 KiB = 81.920 byte complessivi / 81,920 total guest bytes.** Stesso disco per C16 e Plus/4. Emulatore invariato dalla R2; nessun aumento di velocità dichiarato. / Same disk on C16 and Plus/4; emulator unchanged from R2, with no claimed speed increase.
 

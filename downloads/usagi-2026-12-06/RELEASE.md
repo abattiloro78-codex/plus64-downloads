@@ -7,7 +7,7 @@ Versione normale aggiornata di **Usagi Yojimbo per plus/64**, con le regole orig
 - [Sorgenti completi di gioco ed emulatore — ZIP](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-sorgenti-r3-2026-12-06.zip). Sono già inclusi nel pacchetto completo.
 - [SHA256 dei download](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/SHA256SUMS.txt).
 
-La veste del ninja travestito resta marrone durante la svestizione; il ninja scoperto mantiene il blu. Restano incluse le correzioni al caricamento della taverna, ai colori dei samurai conigli quando estraggono la spada, ai tronchi neri dei peschi con fiori bianchi e agli sfondi, insieme alle altre modifiche grafiche precedenti.
+Restano incluse le correzioni al caricamento della taverna, ai colori dei samurai conigli quando estraggono la spada, ai tronchi neri dei peschi con fiori bianchi e agli sfondi, insieme alle altre modifiche grafiche precedenti.
 
 Entrambi gli ospiti usano lo stesso disco e il budget complessivo **64 KiB + 16 KiB = 81.920 byte**. L'emulatore è quello della precedente R2; questa revisione corregge i dati grafici del gioco e non promette un aumento di velocità.
 
@@ -19,7 +19,7 @@ Updated **normal Usagi Yojimbo plus/64 edition**, retaining the original energy 
 
 [Complete Windows package](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-completo-r3-2026-12-06.zip) · [IT/EN programming manuals and SDK](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-manuale-sviluppatore-it-en-2026-12-06.zip) · [Complete corresponding sources](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-sorgenti-r3-2026-12-06.zip) · [Checksums](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/SHA256SUMS.txt)
 
-The disguised ninja's garment remains brown while being removed; the revealed ninja stays blue. Earlier tavern-loading, rabbit-samurai sword-colour, black white-blossom peach-trunk and scenery corrections are retained, together with previous graphics improvements.
+Earlier tavern-loading, rabbit-samurai sword-colour, black white-blossom peach-trunk and scenery corrections are retained, together with previous graphics improvements.
 
 Both hosts use the same disk and **64+16 KiB total guest RAM (81,920 bytes)**. The emulator is unchanged from R2; this revision corrects game graphics data and claims no performance increase. Manuals are technical developer documentation in full Italian and English editions. The full package includes runtime dependencies, SDK, licences and corresponding game/emulator sources.
 
