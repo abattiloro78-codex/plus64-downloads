@@ -13,11 +13,9 @@
 | [Sorgenti completi — ZIP](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/plus64-usagi-sorgenti-r3-2026-12-06.zip) | Sorgenti corrispondenti di gioco ed emulatore; già inclusi nel pacchetto completo. / Corresponding game/emulator sources, also included in the full package. |
 | [SHA256SUMS.txt](https://raw.githubusercontent.com/abattiloro78-codex/plus64-downloads/main/downloads/usagi-2026-12-06/r3/SHA256SUMS.txt) | Checksum dei download. / Download checksums. |
 
-Estrai tutto in una nuova cartella e avvia **AVVIA_USAGI.cmd**, oppure **AVVIA_USAGI_PLUS4.cmd** per l'ospite Plus/4. Nessun aggiornamento precedente necessario. / Extract into a fresh folder and run the matching launcher; no previous update is needed.
+Estrai tutto in una nuova cartella e avvia **AVVIA_USAGI.cmd**, oppure **AVVIA_USAGI_PLUS4.cmd** per l'ospite Plus/4. / Extract into a fresh folder and run the matching launcher.
 
-Sono incluse tutte le precedenti correzioni di taverna, samurai, peschi e scenari. / Previous tavern, samurai, peach-tree and scenery fixes are included.
-
-**64 KiB + 16 KiB = 81.920 byte complessivi / 81,920 total guest bytes.** Stesso disco per C16 e Plus/4. Emulatore invariato dalla R2; nessun aumento di velocità dichiarato. / Same disk on C16 and Plus/4; emulator unchanged from R2, with no claimed speed increase.
+**64 KiB + 16 KiB = 81.920 byte complessivi / 81,920 total guest bytes.** Stesso disco per C16 e Plus/4. / Same disk on C16 and Plus/4.
 
 Le prove e i sorgenti sono inclusi nello ZIP. Prove mirate, non una campagna completa o test Windows nativi/hardware fisico. / Sources and focused test reports are included; no full-campaign, native-Windows or physical-hardware test is claimed.
 
