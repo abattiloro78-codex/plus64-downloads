@@ -1,0 +1,191 @@
+{
+  "status": "PASS-pixel-preserving-original-C64-vs-final-plus64-R3-figures",
+  "game": "Usagi Yojimbo",
+  "before": "Original Commodore 64",
+  "after": "Final plus/64 R3",
+  "final_release_D64_sha256": "7f5f2c78f0a1d041e1fe8fc0d376835a9e8bdef5e94a6e607c0abcf5c1e4ab6a",
+  "method": "Actual emulator captures; controlled scene fixtures, same scene and camera; no image retouching or invented pixels.",
+  "final_total_guest_bytes": 81920,
+  "pairs": [
+    {
+      "scene": 1,
+      "title": "Village entrance",
+      "camera": 0,
+      "original_crop": [
+        32,
+        27,
+        320,
+        216
+      ],
+      "final_crop": [
+        32,
+        32,
+        320,
+        216
+      ],
+      "captures": [
+        {
+          "path": "village-c64.png",
+          "bytes": 4661,
+          "sha256": "bc8cd0ab4eccd9df551fa6b5c537960a59d844dbf23a705f0ce04c7d0b63104e",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "village-plus64-r3.png",
+          "bytes": 8125,
+          "sha256": "b34f46ad47e6d8460f916f59c7bc2be97119aa39329db1fa9e0f70880aa80de6",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "village-side-by-side.png",
+          "bytes": 42200,
+          "sha256": "04d316060915f00ced45c4d3c7a57e68d661f654541614608dcac311e3259375",
+          "size": [
+            1344,
+            592
+          ],
+          "source_pixels_exact_2x": true
+        },
+        {
+          "path": "village-vertical.png",
+          "bytes": 40615,
+          "sha256": "52f50ed9c3cee42bc6d956e9243337fbbe67426204ee2ef4231c1a038392974d",
+          "size": [
+            688,
+            1092
+          ],
+          "source_pixels_exact_2x": true
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "title": "Bridge and water",
+      "camera": 0,
+      "original_crop": [
+        32,
+        27,
+        320,
+        216
+      ],
+      "final_crop": [
+        32,
+        32,
+        320,
+        216
+      ],
+      "captures": [
+        {
+          "path": "bridge-c64.png",
+          "bytes": 5071,
+          "sha256": "e6618e3097e1e6fe494a5421779c264400928f88a30391090902452c85384e7f",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "bridge-plus64-r3.png",
+          "bytes": 8753,
+          "sha256": "70500751e5de8ea8e7dea33297ded47f97f1133ce4c135dbeeaf95f7aecfc4c4",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "bridge-side-by-side.png",
+          "bytes": 44594,
+          "sha256": "0df2fdc9fb6a4198a6dbd8ce730ffebbfb67d48055436e21dd0279d701ba3871",
+          "size": [
+            1344,
+            592
+          ],
+          "source_pixels_exact_2x": true
+        },
+        {
+          "path": "bridge-vertical.png",
+          "bytes": 42401,
+          "sha256": "8dbc5f36a669c65fc8113dc8ea45cc82d89aff463ca3b00a1ff74a3631ae5a2b",
+          "size": [
+            688,
+            1092
+          ],
+          "source_pixels_exact_2x": true
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "Mountains",
+      "camera": 0,
+      "original_crop": [
+        32,
+        27,
+        320,
+        216
+      ],
+      "final_crop": [
+        32,
+        32,
+        320,
+        216
+      ],
+      "captures": [
+        {
+          "path": "mountains-c64.png",
+          "bytes": 6692,
+          "sha256": "a4dfe603a93a46b51d21e5056144427badd749fb86ebe71a59f6985fb72c38d3",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "mountains-plus64-r3.png",
+          "bytes": 10898,
+          "sha256": "a78086bf96f40b41e2333324a9d31cb130375e5c9d027df89224332f00356c31",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "mountains-side-by-side.png",
+          "bytes": 49145,
+          "sha256": "67d9876de916a0fcd787a3ea81a86295314eee2f3f4f7f7c90226764893148ce",
+          "size": [
+            1344,
+            592
+          ],
+          "source_pixels_exact_2x": true
+        },
+        {
+          "path": "mountains-vertical.png",
+          "bytes": 47397,
+          "sha256": "babdfa1b32dec66a725c2789074881cddda31d9f1bc44b726baf564e29dc8ce6",
+          "size": [
+            688,
+            1092
+          ],
+          "source_pixels_exact_2x": true
+        }
+      ]
+    }
+  ],
+  "capture_sources": {
+    "C64": {
+      "original_disk_sha256": "68e476cadac7160abdb290fc6d1636d9e52e14e4f0027bc7f04f752fa6325808",
+      "original_graphics_unchanged": true,
+      "decoded_original_game_source_sha256": "b2d7e1d9d00baa1ccffe32118e75d51ea72f079d902c1b34b6386a80a0697cc1",
+      "emulator": "x64sc",
+      "emulator_sha256": "f13ee0f26be685c953cc1777dc31989e4d45abc2659c870927f5e1911ac06b02",
+      "method": "Controlled GAME-mode scene fixtures in the actual C64 emulator."
+    },
+    "plus64": {
+      "release": "Usagi R3 normal public build",
+      "D64_sha256": "7f5f2c78f0a1d041e1fe8fc0d376835a9e8bdef5e94a6e607c0abcf5c1e4ab6a",
+      "MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+      "VM_method2_sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f",
+      "core_unchanged_from_release": true,
+      "method": "Native Plus64 observer, screenshots from running guest; BMP to PNG lossless conversion only."
+    },
+    "camera": 0,
+    "hero_world_X": 96,
+    "warm_publications": 12
+  }
+}
