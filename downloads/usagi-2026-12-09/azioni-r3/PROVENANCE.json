@@ -1,0 +1,276 @@
+{
+  "status": "PASS-pixel-preserving-C64-and-final-R3-action-comparisons",
+  "method": "Real emulator screenshots of genuine game animations. The eating captures use original scene12 and its naturally spawned merchant. No recolouring, retouching or invented pixels.",
+  "final_D64_sha256": "7f5f2c78f0a1d041e1fe8fc0d376835a9e8bdef5e94a6e607c0abcf5c1e4ab6a",
+  "pairs": [
+    {
+      "slug": "attack",
+      "title": "Attacking",
+      "scene": 1,
+      "original_camera": 0,
+      "final_camera": 0,
+      "hero_world_X": 100,
+      "raw_pose": 5,
+      "original_detail_crop": [
+        80,
+        123,
+        160,
+        104
+      ],
+      "final_detail_crop": [
+        80,
+        128,
+        160,
+        104
+      ],
+      "event": "Original sword-combo script68C0; ordinary UP+FIRE draw followed by FIRE attack.",
+      "captures": [
+        {
+          "path": "attack-c64.png",
+          "bytes": 4743,
+          "sha256": "c67b5a4c7e82fc554afd034da5ed167941f9da13e837e42d142439a09f334306",
+          "source_sha256": "fcf4b2cb5794716b8a8029e843550b0138eaf7b8aecb982db54c09bbde5a5a08",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "attack-plus64-r3.png",
+          "bytes": 8279,
+          "sha256": "71357e8ed8d9af62f87a3e2e16bb9e77651f21a22d0b54779537c60c12577912",
+          "source_sha256": "71357e8ed8d9af62f87a3e2e16bb9e77651f21a22d0b54779537c60c12577912",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "attack-side-by-side.png",
+          "bytes": 39537,
+          "sha256": "f8b24fbef5b26e60b6a6ec629071db210ab23218fad033f3eb1a5b00fb169be6",
+          "size": [
+            1344,
+            592
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "attack-vertical.png",
+          "bytes": 38173,
+          "sha256": "e8ab7c32a2f78573e47f5d57824eb7e28a4ca1f209910af04735e60d82465d0f",
+          "size": [
+            688,
+            1092
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "attack-detail-side-by-side.png",
+          "bytes": 31342,
+          "sha256": "26083a5df05323fcba0c043eba48f53b222ca8bcab7e6fa68d8bb7a5b9fcbe49",
+          "size": [
+            1344,
+            576
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "attack-detail-vertical.png",
+          "bytes": 29987,
+          "sha256": "591c8f2d698b736c1a7ab2714195d7aa7b6f9db4181b7084d3dbb58e46be9e15",
+          "size": [
+            688,
+            1060
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        }
+      ]
+    },
+    {
+      "slug": "wounded",
+      "title": "Hit and wounded",
+      "scene": 1,
+      "original_camera": 609,
+      "final_camera": 610,
+      "hero_world_X": 749,
+      "raw_pose": 27,
+      "original_detail_crop": [
+        112,
+        123,
+        160,
+        104
+      ],
+      "final_detail_crop": [
+        112,
+        128,
+        160,
+        104
+      ],
+      "event": "Real second nonfatal hit, original hurt script6987; hero already hasHP7 and the following actual damage store leavesHP5. Independent captures retain their one-pixel natural scrolling phase difference.",
+      "captures": [
+        {
+          "path": "wounded-c64.png",
+          "bytes": 5106,
+          "sha256": "ad69a5fff76fb96aca2b63c5471a47cd3061d52790aa5b2c0bb6c03d58c059ad",
+          "source_sha256": "dd693ae36eb0963c6a96b6a863de0e84b16a747758fcbdba91ae49e098d56a01",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "wounded-plus64-r3.png",
+          "bytes": 8788,
+          "sha256": "e7470724158044c70dd1dbdaad3cf5343eebfaf9d5cf23749de4f0f3eee344ab",
+          "source_sha256": "e7470724158044c70dd1dbdaad3cf5343eebfaf9d5cf23749de4f0f3eee344ab",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "wounded-side-by-side.png",
+          "bytes": 41019,
+          "sha256": "119efb68bbc54e330d526822c39497b262b6c39178ee3dfbde9c4159e2ef012c",
+          "size": [
+            1344,
+            592
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "wounded-vertical.png",
+          "bytes": 39759,
+          "sha256": "661dcbb676e39eb98e882896dc02c2a8b16e7c90f55590083a2ad12365fd3c5b",
+          "size": [
+            688,
+            1092
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "wounded-detail-side-by-side.png",
+          "bytes": 34567,
+          "sha256": "987e79971f769bc40bfd10922a291e3805e6aa6a18e65f67afaae9aa68037198",
+          "size": [
+            1344,
+            576
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "wounded-detail-vertical.png",
+          "bytes": 33143,
+          "sha256": "69454c3fd12f5e66e2a1ed6b4a278fbbd1f00184c14bb55d84f432a8f1cc54c9",
+          "size": [
+            688,
+            1060
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        }
+      ]
+    },
+    {
+      "slug": "eating",
+      "title": "Eating",
+      "scene": 12,
+      "original_camera": 42,
+      "final_camera": 42,
+      "hero_world_X": 191,
+      "merchant_world_X": 231,
+      "raw_pose": 32,
+      "original_detail_crop": [
+        141,
+        123,
+        160,
+        104
+      ],
+      "final_detail_crop": [
+        141,
+        128,
+        160,
+        104
+      ],
+      "event": "Natural scene12 merchant from original record818B, ordinary approach and payment, wallet3to2; genuine eating script69A0 followed by the real food-healing store. No synthetic NPC spawn.",
+      "captures": [
+        {
+          "path": "eating-c64.png",
+          "bytes": 3943,
+          "sha256": "1804e7dbd4a210965b679990332030c0e278a4a0f506dddfeab917e5e1f75979",
+          "source_sha256": "529c0dbe743abc1587d343a7bf1831aa3599a4b32e6b9750f9df1a9198aece49",
+          "capture_pixels_exact": true
+        },
+        {
+          "path": "eating-plus64-r3.png",
+          "bytes": 5989,
+          "sha256": "ee4ec471ce6233b3a773a7c9a269d36608f75f13adb31fa3a9cfcb83910a7a86",
+          "source_sha256": "ee4ec471ce6233b3a773a7c9a269d36608f75f13adb31fa3a9cfcb83910a7a86",
+          "capture_pixels_exact": true
+        }
+      ],
+      "figures": [
+        {
+          "path": "eating-side-by-side.png",
+          "bytes": 35240,
+          "sha256": "35e505637c529096941b0bf65e5c85e2bfc79679aa4f11e3fb1efd6f2b56f184",
+          "size": [
+            1344,
+            592
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "eating-vertical.png",
+          "bytes": 33231,
+          "sha256": "ba50301cfb1536b89a66b3f77c2ed7db8c85a79165188f5eb5ead1ad578374c0",
+          "size": [
+            688,
+            1092
+          ],
+          "scale": 2,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "eating-detail-side-by-side.png",
+          "bytes": 30163,
+          "sha256": "36f4df8bf3d178aa238baf3f701fc2a3862bce7c1207214828fbaca54e47caf9",
+          "size": [
+            1344,
+            576
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        },
+        {
+          "path": "eating-detail-vertical.png",
+          "bytes": 28734,
+          "sha256": "5097026ba6a4f25bfc19a4e12b0d16daaf52b19f0f28276b11a0d220042bfe1a",
+          "size": [
+            688,
+            1060
+          ],
+          "scale": 4,
+          "source_pixels_exact": true
+        }
+      ]
+    }
+  ],
+  "capture_sources": {
+    "C64_original_disk_sha256": "68e476cadac7160abdb290fc6d1636d9e52e14e4f0027bc7f04f752fa6325808",
+    "C64_emulator": "x64sc",
+    "C64_emulator_sha256": "f13ee0f26be685c953cc1777dc31989e4d45abc2659c870927f5e1911ac06b02",
+    "final_release": "Normal Usagi plus/64 R3",
+    "final_MAIN_sha256": "f18f0d95100f4fc66eccd22ddea6983f76f77d392f986b8648225909a58c88b4",
+    "final_VM_sha256": "76f860aef179d9d0f17cd16bc419ec3cf3072d57881d6633f3ee98eb75c44b1f",
+    "core_and_game_artifacts_modified": false,
+    "hero_pose_or_HP_forced": false,
+    "food_merchant_from_original_map": {
+      "scene": 12,
+      "record": "818B",
+      "record_bytes": "00 00 2D 00 24"
+    },
+    "capture_scope": "Controlled scene selection for screenshots, followed by ordinary game controls and real action events; no full-playthrough claim."
+  }
+}
